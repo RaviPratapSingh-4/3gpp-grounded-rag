@@ -9,7 +9,7 @@ from pydantic import BaseModel
 from generate import answer_question
 from store import init_db, ingest_processed_file
 
-app = FastAPI(title="Mavenir 3GPP RAG Chatbot", version="0.1.0")
+app = FastAPI(title="3GPP Grounded RAG Chatbot", version="0.1.0")
 
 
 class ChatRequest(BaseModel):

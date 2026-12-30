@@ -14,7 +14,7 @@ from psycopg2.extras import execute_values, RealDictCursor
 from sentence_transformers import SentenceTransformer
 
 EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"  # 384-dim, same as Tollgate
-DB_DSN = os.environ.get("DATABASE_URL", "postgresql://localhost/mavenir_rag")
+DB_DSN = os.environ.get("DATABASE_URL", "postgresql://localhost/rag_3gpp")
 
 # Below this cosine similarity, we don't trust the match enough to answer from it.
 # This threshold IS the hallucination-control mechanism, not the LLM prompt alone —

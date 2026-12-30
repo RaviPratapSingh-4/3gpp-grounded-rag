@@ -69,7 +69,7 @@ pip install -r requirements.txt
 ### 2. Start Postgres with pgvector
 
 ```bash
-docker run -d --name mavenir-pgvector -e POSTGRES_PASSWORD=postgres \
+docker run -d --name 3gpp-pgvector -e POSTGRES_PASSWORD=postgres \
   -p 5432:5432 pgvector/pgvector:pg16
 ```
 
