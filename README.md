@@ -1,4 +1,4 @@
-# Mavenir 3GPP RAG Chatbot
+# 3GPP Grounded RAG Chatbot
 
 A retrieval-augmented chatbot grounded in 5G System 3GPP specifications, built for
 near-zero hallucination: every answer is retrieved from actual spec clauses,
